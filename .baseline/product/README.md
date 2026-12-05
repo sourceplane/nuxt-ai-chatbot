@@ -62,7 +62,7 @@ The chat answers with **Workers AI** — Kimi K2.6 by default, GLM 4.7 Flash
 for the titles — through the Worker's `AI` binding, on the Cloudflare account
 it deploys into: nothing to configure, and the account's Workers AI usage is
 what it costs. The template's own models — Claude Haiku 4.5, Gemini 3 Flash
-and GPT-5 Nano, through the [Vercel AI Gateway](https://vercel.com/docs/ai-gateway) —
+and GPT-5 Nano, through the Vercel AI Gateway —
 and its web search and dictation appear once you give it the gateway's key:
 store it as the product's Orun secret `AI_GATEWAY_API_KEY` on each
 environment, then redeploy (below). The picker only ever shows what can
